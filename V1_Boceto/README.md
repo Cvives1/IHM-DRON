@@ -16,8 +16,7 @@ La sección Revisión selecciona el perfil Inspector. Abre la instalación y eli
 
 ## Organización
 
-| Componente | Responsabilidad |
-| --- | --- |
+
 | main.cpp y CMakeLists.txt | Arranque y empaquetado de recursos. |
 | Main.qml | Navegación entre perfiles y secciones, C-00. |
 | Planificacion.qml y Checklist.qml | Preparación de misión y seis comprobaciones, C-01 y C-02. |

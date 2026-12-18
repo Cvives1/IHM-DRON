@@ -16,8 +16,7 @@ La sección Revisión selecciona el perfil Inspector. Abre la instalación y eli
 - Ctrl+E abre Escenarios. Ctrl+M cambia el modo en un vuelo normal ya iniciado.\n
 ## Organización
 
-| Componente | Responsabilidad |
-| --- | --- |
+
 | main.cpp y CMakeLists.txt | Arranque y empaquetado de recursos. |
 | Main.qml | Navegación entre perfiles y secciones, C-00. |
 | Planificacion.qml y Checklist.qml | Preparación de misión y seis comprobaciones, C-01 y C-02. |
