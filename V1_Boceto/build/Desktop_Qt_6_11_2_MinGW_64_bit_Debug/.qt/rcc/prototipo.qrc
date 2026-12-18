@@ -1,0 +1,19 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="Alarma.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Alarma.qml</file>
+    <file alias="Boton.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Boton.qml</file>
+    <file alias="Captura.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Captura.qml</file>
+    <file alias="Checklist.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Checklist.qml</file>
+    <file alias="Estilo.js">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Estilo.js</file>
+    <file alias="Historico.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Historico.qml</file>
+    <file alias="Incidencia.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Incidencia.qml</file>
+    <file alias="Main.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Main.qml</file>
+    <file alias="Mapa.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Mapa.qml</file>
+    <file alias="Panel.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Panel.qml</file>
+    <file alias="Planificacion.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Planificacion.qml</file>
+    <file alias="Revision.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Revision.qml</file>
+    <file alias="Texto.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Texto.qml</file>
+    <file alias="Vuelo.qml">C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/Vuelo.qml</file>
+  </qresource>
+</RCC>
+

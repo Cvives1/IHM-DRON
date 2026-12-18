@@ -1,0 +1,4 @@
+C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V2_Navegacion/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/CMakeFiles/EstacionIHM.dir
+C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V2_Navegacion/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/CMakeFiles/EstacionIHM_qmlimportscan.dir
+C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V2_Navegacion/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V2_Navegacion/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir

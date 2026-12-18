@@ -1,0 +1,69 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "EstacionIHM",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "EstacionIHM::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EstacionIHM-Debug-f9a79f640cc960b9c0a6.json",
+					"name" : "EstacionIHM",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EstacionIHM_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EstacionIHM_qmlimportscan-Debug-138be3729eb1211cd86c.json",
+					"name" : "EstacionIHM_qmlimportscan",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V3_Prototipo/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug",
+		"source" : "C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V3_Prototipo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

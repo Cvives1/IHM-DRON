@@ -1,0 +1,8 @@
+# ninja log v6
+51	256	8193273943610782	.qt/qml_imports/EstacionIHM_build.cmake	ad01c5138f7e1487
+51	256	8193273943610782	C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V3_Prototipo/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/qml_imports/EstacionIHM_build.cmake	ad01c5138f7e1487
+257	443	8193273945660051	.qt/rcc/qrc_prototipo.cpp	7909ed9cc6a7a5c4
+257	443	8193273945660051	C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V3_Prototipo/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qrc_prototipo.cpp	7909ed9cc6a7a5c4
+451	726	8193273946035639	CMakeFiles/EstacionIHM.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qrc_prototipo.cpp.obj	9a3b3383080a160b
+444	2846	8193273945970562	CMakeFiles/EstacionIHM.dir/main.cpp.obj	4eb92673b0f3fa2e
+2849	3168	8193273970022404	EstacionIHM.exe	4768a0b0df88526a

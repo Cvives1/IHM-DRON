@@ -1,0 +1,11 @@
+-rootPath
+C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto
+-cmake-output
+-output-file
+C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/qml_imports/EstacionIHM_build.cmake
+-importPath
+C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug
+-importPath
+C:/Qt/6.11.2/mingw_64/qml
+-qrcFiles
+C:/Users/hp/OneDrive - UPV/3.ASIGNATURAS/IHM/proyectofinal/IHM-DRON/V1_Boceto/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/prototipo.qrc
