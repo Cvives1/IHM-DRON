@@ -2,6 +2,14 @@
 
 Prototipo independiente para la entrega 4 de Interfaz Humano-Máquina. Estación de tierra, tema B.
 
+## Compilación y ejecución
+
+1. Abrir Qt Creator.
+2. Seleccionar Archivo > Abrir archivo o proyecto.
+3. Abrir el fichero CMakeLists.txt.
+4. Seleccionar un kit de Qt 6.
+5. Pulsar Configurar proyecto.
+6. Pulsar Ejecutar (Ctrl+R).
 
 ## Recorrido
 
