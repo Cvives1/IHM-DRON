@@ -2,24 +2,6 @@
 
 Prototipo independiente para la entrega 4 de Interfaz Humano-Máquina. Estación de tierra, tema B.
 
-## Cómo abrirlo en un ordenador del laboratorio
-
-1. Abre Qt Creator, elige Archivo → Abrir archivo o proyecto y selecciona el CMakeLists.txt de esta misma carpeta.
-2. Elige un kit Desktop Qt 6 con Qt Quick, Qt Quick Controls, compilador C++17 y CMake 3.16 o superior. Usa una carpeta de compilación vacía propia de esta versión.
-3. Pulsa Configurar proyecto y después Ctrl+R. F11 alterna la pantalla completa. El diseño de referencia es de 1920 × 1080.
-
-Si se indica que falta Qt6Config.cmake, revisa que hayas seleccionado un kit de Qt 6 y no uno con el compilador solo. Si cambias de versión y CMake recuerda otra ruta, selecciona una carpeta de compilación nueva.
-
-## Alternativa por terminal
-
-Desde el terminal del kit de Qt 6, sitúate en esta carpeta. El kit debe estar en el PATH y CMake debe conocer el prefijo de instalación de Qt.
-
-```bash
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build --config Release
-```
-
-En Linux con el generador Makefiles o Ninja, ejecuta `./build/EstacionIHM`. En Windows con MinGW o Ninja, abre `build\EstacionIHM.exe` desde el terminal del kit. Con el generador de Visual Studio, el ejecutable está normalmente en `build\Release\EstacionIHM.exe`. Si usas Qt Creator, basta con Ctrl+R.
 
 ## Recorrido
 
