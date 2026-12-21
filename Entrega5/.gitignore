@@ -1,0 +1,11 @@
+build*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.user
+*.user.*
+.qtcreator/
+*.autosave
+~$*
+.DS_Store
+Thumbs.db
